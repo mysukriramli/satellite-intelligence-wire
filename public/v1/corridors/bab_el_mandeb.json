@@ -7,9 +7,24 @@
     44.0,
     14.0
   ],
-  "updated_at_utc": "2026-11-27T16:25:41.084963+00:00",
-  "recent_passes_count": 3,
+  "updated_at_utc": "2026-11-28T15:17:36.316857+00:00",
+  "recent_passes_count": 4,
   "scenes": [
+    {
+      "scene_id": "S1D_IW_GRDH_1SDV_20261127T152626_20261127T152651_005655_00ADAA",
+      "corridor_id": "bab_el_mandeb",
+      "sensor_type": "RADAR_SAR_SENTINEL1",
+      "observation_date": "2026-11-27",
+      "timestamp_utc": "2026-11-27T15:26:38.902248+00:00",
+      "platform": "sentinel-1d",
+      "mgrs_or_orbit": "ORBIT_14_ascending",
+      "cloud_cover_pct": 0.0,
+      "h3_coverage_count": 1,
+      "centroid_lat": 12.237849,
+      "centroid_lon": 41.269232,
+      "canonical_asset_href": "",
+      "thumbnail_url": ""
+    },
     {
       "scene_id": "S1D_IW_GRDH_1SDV_20261127T025948_20261127T030013_005647_00AD66",
       "corridor_id": "bab_el_mandeb",
