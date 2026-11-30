@@ -7,38 +7,23 @@
     -79.4,
     9.4
   ],
-  "updated_at_utc": "2026-11-29T15:20:31.350247+00:00",
-  "recent_passes_count": 2,
+  "updated_at_utc": "2026-11-30T18:49:43.807981+00:00",
+  "recent_passes_count": 1,
   "scenes": [
     {
-      "scene_id": "S2B_MSIL2A_20261127T155529_R011_T17PNL_20261127T193614",
+      "scene_id": "S2C_MSIL2A_20261129T154551_R111_T17PPK_20261129T183215",
       "corridor_id": "panama_canal",
       "sensor_type": "OPTICAL_SENTINEL2",
-      "observation_date": "2026-11-27",
-      "timestamp_utc": "2026-11-27T15:55:29.024000+00:00",
-      "platform": "Sentinel-2B",
-      "mgrs_or_orbit": "17PNL",
-      "cloud_cover_pct": 27.52,
+      "observation_date": "2026-11-29",
+      "timestamp_utc": "2026-11-29T15:45:51.025000+00:00",
+      "platform": "Sentinel-2C",
+      "mgrs_or_orbit": "17PPK",
+      "cloud_cover_pct": 11.13,
       "h3_coverage_count": 1,
-      "centroid_lat": 9.454172,
-      "centroid_lon": -80.49935,
-      "canonical_asset_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/17/P/NL/2026/11/27/S2B_MSIL2A_20261127T155529_N0513_R011_T17PNL_20261127T193614.SAFE/GRANULE/L2A_T17PNL_A050802_20261127T155616/IMG_DATA/R10m/T17PNL_20261127T155529_TCI_10m.tif",
-      "thumbnail_url": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/17/P/NL/2026/11/27/S2B_MSIL2A_20261127T155529_N0513_R011_T17PNL_20261127T193614.SAFE/GRANULE/L2A_T17PNL_A050802_20261127T155616/IMG_DATA/R10m/T17PNL_20261127T155529_TCI_10m.tif?st=2026-11-28T15%3A20%3A32Z&se=2026-11-29T16%3A05%3A32Z&sp=rl&sv=2025-07-05&sr=c&skoid=9c8ff44a-6a2c-4dfb-b298-1c9212f64d9a&sktid=72f988bf-86f1-41af-91ab-2d7cd011db47&skt=2026-11-29T12%3A47%3A42Z&ske=2026-12-06T12%3A47%3A42Z&sks=b&skv=2025-07-05&sig=23NOIfvXOFZ4OyrssbLkB7QikBF/IS/iB7xK7iLGq5Y%3D"
-    },
-    {
-      "scene_id": "S2B_MSIL2A_20261127T155529_R011_T17PNK_20261127T193614",
-      "corridor_id": "panama_canal",
-      "sensor_type": "OPTICAL_SENTINEL2",
-      "observation_date": "2026-11-27",
-      "timestamp_utc": "2026-11-27T15:55:29.024000+00:00",
-      "platform": "Sentinel-2B",
-      "mgrs_or_orbit": "17PNK",
-      "cloud_cover_pct": 27.58,
-      "h3_coverage_count": 1,
-      "centroid_lat": 8.549655,
-      "centroid_lon": -80.500662,
-      "canonical_asset_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/17/P/NK/2026/11/27/S2B_MSIL2A_20261127T155529_N0513_R011_T17PNK_20261127T193614.SAFE/GRANULE/L2A_T17PNK_A050802_20261127T155616/IMG_DATA/R10m/T17PNK_20261127T155529_TCI_10m.tif",
-      "thumbnail_url": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/17/P/NK/2026/11/27/S2B_MSIL2A_20261127T155529_N0513_R011_T17PNK_20261127T193614.SAFE/GRANULE/L2A_T17PNK_A050802_20261127T155616/IMG_DATA/R10m/T17PNK_20261127T155529_TCI_10m.tif?st=2026-11-28T15%3A20%3A32Z&se=2026-11-29T16%3A05%3A32Z&sp=rl&sv=2025-07-05&sr=c&skoid=9c8ff44a-6a2c-4dfb-b298-1c9212f64d9a&sktid=72f988bf-86f1-41af-91ab-2d7cd011db47&skt=2026-11-29T12%3A47%3A42Z&ske=2026-12-06T12%3A47%3A42Z&sks=b&skv=2025-07-05&sig=23NOIfvXOFZ4OyrssbLkB7QikBF/IS/iB7xK7iLGq5Y%3D"
+      "centroid_lat": 8.547384,
+      "centroid_lon": -79.591913,
+      "canonical_asset_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/17/P/PK/2026/11/29/S2C_MSIL2A_20261129T154551_N0513_R111_T17PPK_20261129T183215.SAFE/GRANULE/L2A_T17PPK_A011664_20261129T154547/IMG_DATA/R10m/T17PPK_20261129T154551_TCI_10m.tif",
+      "thumbnail_url": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/17/P/PK/2026/11/29/S2C_MSIL2A_20261129T154551_N0513_R111_T17PPK_20261129T183215.SAFE/GRANULE/L2A_T17PPK_A011664_20261129T154547/IMG_DATA/R10m/T17PPK_20261129T154551_TCI_10m.tif?st=2026-11-29T18%3A49%3A46Z&se=2026-11-30T19%3A34%3A46Z&sp=rl&sv=2025-07-05&sr=c&skoid=9c8ff44a-6a2c-4dfb-b298-1c9212f64d9a&sktid=72f988bf-86f1-41af-91ab-2d7cd011db47&skt=2026-11-30T10%3A01%3A10Z&ske=2026-12-07T10%3A01%3A10Z&sks=b&skv=2025-07-05&sig=YJ8kfpxcJE3T6IOqWjnHB6RZ2jpVjMT8gFJeEc%2BGl7w%3D"
     }
   ]
 }
