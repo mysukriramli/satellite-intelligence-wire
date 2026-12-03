@@ -7,9 +7,24 @@
     104.5,
     6.0
   ],
-  "updated_at_utc": "2026-12-02T01:47:45.860789+00:00",
+  "updated_at_utc": "2026-12-03T06:44:21.020991+00:00",
   "recent_passes_count": 5,
   "scenes": [
+    {
+      "scene_id": "S2B_MSIL2A_20261202T031109_R075_T48NVG_20261202T064351",
+      "corridor_id": "strait_of_malacca",
+      "sensor_type": "OPTICAL_SENTINEL2",
+      "observation_date": "2026-12-02",
+      "timestamp_utc": "2026-12-02T03:11:09.024000+00:00",
+      "platform": "Sentinel-2B",
+      "mgrs_or_orbit": "48NVG",
+      "cloud_cover_pct": 14.24,
+      "h3_coverage_count": 1,
+      "centroid_lat": 1.313083,
+      "centroid_lon": 104.70391,
+      "canonical_asset_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/48/N/VG/2026/12/02/S2B_MSIL2A_20261202T031109_N0513_R075_T48NVG_20261202T064351.SAFE/GRANULE/L2A_T48NVG_A050866_20261202T032617/IMG_DATA/R10m/T48NVG_20261202T031109_TCI_10m.tif",
+      "thumbnail_url": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/48/N/VG/2026/12/02/S2B_MSIL2A_20261202T031109_N0513_R075_T48NVG_20261202T064351.SAFE/GRANULE/L2A_T48NVG_A050866_20261202T032617/IMG_DATA/R10m/T48NVG_20261202T031109_TCI_10m.tif?st=2026-12-02T06%3A44%3A22Z&se=2026-12-03T07%3A29%3A22Z&sp=rl&sv=2025-07-05&sr=c&skoid=9c8ff44a-6a2c-4dfb-b298-1c9212f64d9a&sktid=72f988bf-86f1-41af-91ab-2d7cd011db47&skt=2026-12-03T05%3A26%3A25Z&ske=2026-12-10T05%3A26%3A25Z&sks=b&skv=2025-07-05&sig=FOVDxebMHvwAV8PwiADxi2Rshu9eQKPgqemGOuE68Po%3D"
+    },
     {
       "scene_id": "S1D_IW_GRDH_1SDV_20261201T113409_20261201T113434_005711_00AF9F",
       "corridor_id": "strait_of_malacca",
@@ -67,21 +82,6 @@
       "h3_coverage_count": 1,
       "centroid_lat": 0.883172,
       "centroid_lon": 101.20015,
-      "canonical_asset_href": "",
-      "thumbnail_url": ""
-    },
-    {
-      "scene_id": "S1C_IW_GRDH_1SDV_20261130T114107_20261130T114136_010565_01521B",
-      "corridor_id": "strait_of_malacca",
-      "sensor_type": "RADAR_SAR_SENTINEL1",
-      "observation_date": "2026-11-30",
-      "timestamp_utc": "2026-11-30T11:41:21.727508+00:00",
-      "platform": "sentinel-1c",
-      "mgrs_or_orbit": "ORBIT_142_ascending",
-      "cloud_cover_pct": 0.0,
-      "h3_coverage_count": 1,
-      "centroid_lat": 1.752391,
-      "centroid_lon": 98.947468,
       "canonical_asset_href": "",
       "thumbnail_url": ""
     }
