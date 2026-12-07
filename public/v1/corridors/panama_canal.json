@@ -7,38 +7,7 @@
     -79.4,
     9.4
   ],
-  "updated_at_utc": "2026-12-06T15:27:29.813803+00:00",
-  "recent_passes_count": 2,
-  "scenes": [
-    {
-      "scene_id": "S1D_IW_GRDH_1SDV_20261204T233109_20261204T233137_005762_00B155",
-      "corridor_id": "panama_canal",
-      "sensor_type": "RADAR_SAR_SENTINEL1",
-      "observation_date": "2026-12-04",
-      "timestamp_utc": "2026-12-04T23:31:23.246333+00:00",
-      "platform": "sentinel-1d",
-      "mgrs_or_orbit": "ORBIT_121_ascending",
-      "cloud_cover_pct": 0.0,
-      "h3_coverage_count": 1,
-      "centroid_lat": 9.552432,
-      "centroid_lon": -79.570591,
-      "canonical_asset_href": "",
-      "thumbnail_url": ""
-    },
-    {
-      "scene_id": "S1D_IW_GRDH_1SDV_20261204T110550_20261204T110619_005754_00B111",
-      "corridor_id": "panama_canal",
-      "sensor_type": "RADAR_SAR_SENTINEL1",
-      "observation_date": "2026-12-04",
-      "timestamp_utc": "2026-12-04T11:06:05.060399+00:00",
-      "platform": "sentinel-1d",
-      "mgrs_or_orbit": "ORBIT_113_descending",
-      "cloud_cover_pct": 0.0,
-      "h3_coverage_count": 1,
-      "centroid_lat": 9.175341,
-      "centroid_lon": -79.622379,
-      "canonical_asset_href": "",
-      "thumbnail_url": ""
-    }
-  ]
+  "updated_at_utc": "2026-12-07T18:52:47.404264+00:00",
+  "recent_passes_count": 0,
+  "scenes": []
 }
