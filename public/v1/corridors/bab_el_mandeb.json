@@ -7,7 +7,68 @@
     44.0,
     14.0
   ],
-  "updated_at_utc": "2026-12-08T17:56:49.529055+00:00",
-  "recent_passes_count": 0,
-  "scenes": []
+  "updated_at_utc": "2026-12-09T20:20:09.874604+00:00",
+  "recent_passes_count": 4,
+  "scenes": [
+    {
+      "scene_id": "S1D_IW_GRDH_1SDV_20261209T152625_20261209T152650_005830_00B3BB",
+      "corridor_id": "bab_el_mandeb",
+      "sensor_type": "RADAR_SAR_SENTINEL1",
+      "observation_date": "2026-12-09",
+      "timestamp_utc": "2026-12-09T15:26:38.296019+00:00",
+      "platform": "sentinel-1d",
+      "mgrs_or_orbit": "ORBIT_14_ascending",
+      "cloud_cover_pct": 0.0,
+      "h3_coverage_count": 1,
+      "centroid_lat": 12.237706,
+      "centroid_lon": 41.269545,
+      "canonical_asset_href": "",
+      "thumbnail_url": ""
+    },
+    {
+      "scene_id": "S1D_IW_GRDH_1SDV_20261209T025948_20261209T030013_005822_00B376",
+      "corridor_id": "bab_el_mandeb",
+      "sensor_type": "RADAR_SAR_SENTINEL1",
+      "observation_date": "2026-12-09",
+      "timestamp_utc": "2026-12-09T03:00:00.594298+00:00",
+      "platform": "sentinel-1d",
+      "mgrs_or_orbit": "ORBIT_6_descending",
+      "cloud_cover_pct": 0.0,
+      "h3_coverage_count": 1,
+      "centroid_lat": 11.291813,
+      "centroid_lon": 42.167648,
+      "canonical_asset_href": "",
+      "thumbnail_url": ""
+    },
+    {
+      "scene_id": "S1D_IW_GRDH_1SDV_20261209T025923_20261209T025948_005822_00B376",
+      "corridor_id": "bab_el_mandeb",
+      "sensor_type": "RADAR_SAR_SENTINEL1",
+      "observation_date": "2026-12-09",
+      "timestamp_utc": "2026-12-09T02:59:35.594531+00:00",
+      "platform": "sentinel-1d",
+      "mgrs_or_orbit": "ORBIT_6_descending",
+      "cloud_cover_pct": 0.0,
+      "h3_coverage_count": 1,
+      "centroid_lat": 12.800661,
+      "centroid_lon": 42.478302,
+      "canonical_asset_href": "",
+      "thumbnail_url": ""
+    },
+    {
+      "scene_id": "S1D_IW_GRDH_1SDV_20261209T025858_20261209T025923_005822_00B376",
+      "corridor_id": "bab_el_mandeb",
+      "sensor_type": "RADAR_SAR_SENTINEL1",
+      "observation_date": "2026-12-09",
+      "timestamp_utc": "2026-12-09T02:59:10.594765+00:00",
+      "platform": "sentinel-1d",
+      "mgrs_or_orbit": "ORBIT_6_descending",
+      "cloud_cover_pct": 0.0,
+      "h3_coverage_count": 1,
+      "centroid_lat": 14.31136,
+      "centroid_lon": 42.777681,
+      "canonical_asset_href": "",
+      "thumbnail_url": ""
+    }
+  ]
 }

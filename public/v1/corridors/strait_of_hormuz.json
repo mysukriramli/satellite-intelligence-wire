@@ -7,9 +7,39 @@
     57.5,
     27.5
   ],
-  "updated_at_utc": "2026-12-08T17:56:49.529055+00:00",
+  "updated_at_utc": "2026-12-09T20:20:09.874604+00:00",
   "recent_passes_count": 6,
   "scenes": [
+    {
+      "scene_id": "S1C_IW_GRDH_1SDV_20261209T020629_20261209T020703_010691_01562A",
+      "corridor_id": "strait_of_hormuz",
+      "sensor_type": "RADAR_SAR_SENTINEL1",
+      "observation_date": "2026-12-09",
+      "timestamp_utc": "2026-12-09T02:06:46.271432+00:00",
+      "platform": "sentinel-1c",
+      "mgrs_or_orbit": "ORBIT_93_descending",
+      "cloud_cover_pct": 0.0,
+      "h3_coverage_count": 1,
+      "centroid_lat": 24.5056,
+      "centroid_lon": 57.176935,
+      "canonical_asset_href": "",
+      "thumbnail_url": ""
+    },
+    {
+      "scene_id": "S1C_IW_GRDH_1SDV_20261209T020600_20261209T020629_010691_01562A",
+      "corridor_id": "strait_of_hormuz",
+      "sensor_type": "RADAR_SAR_SENTINEL1",
+      "observation_date": "2026-12-09",
+      "timestamp_utc": "2026-12-09T02:06:14.823463+00:00",
+      "platform": "sentinel-1c",
+      "mgrs_or_orbit": "ORBIT_93_descending",
+      "cloud_cover_pct": 0.0,
+      "h3_coverage_count": 1,
+      "centroid_lat": 26.400823,
+      "centroid_lon": 57.571064,
+      "canonical_asset_href": "",
+      "thumbnail_url": ""
+    },
     {
       "scene_id": "S1D_IW_GRDH_1SDV_20261208T021453_20261208T021518_005807_00B2EC",
       "corridor_id": "strait_of_hormuz",
@@ -67,36 +97,6 @@
       "h3_coverage_count": 1,
       "centroid_lat": 28.101803,
       "centroid_lon": 58.662436,
-      "canonical_asset_href": "",
-      "thumbnail_url": ""
-    },
-    {
-      "scene_id": "S1C_IW_GRDH_1SDV_20261206T141614_20261206T141634_010655_0154F5",
-      "corridor_id": "strait_of_hormuz",
-      "sensor_type": "RADAR_SAR_SENTINEL1",
-      "observation_date": "2026-12-06",
-      "timestamp_utc": "2026-12-06T14:16:24.271347+00:00",
-      "platform": "sentinel-1c",
-      "mgrs_or_orbit": "ORBIT_57_ascending",
-      "cloud_cover_pct": 0.0,
-      "h3_coverage_count": 1,
-      "centroid_lat": 26.856759,
-      "centroid_lon": 56.824266,
-      "canonical_asset_href": "",
-      "thumbnail_url": ""
-    },
-    {
-      "scene_id": "S1C_IW_GRDH_1SDV_20261206T141549_20261206T141614_010655_0154F5",
-      "corridor_id": "strait_of_hormuz",
-      "sensor_type": "RADAR_SAR_SENTINEL1",
-      "observation_date": "2026-12-06",
-      "timestamp_utc": "2026-12-06T14:16:01.943000+00:00",
-      "platform": "sentinel-1c",
-      "mgrs_or_orbit": "ORBIT_57_ascending",
-      "cloud_cover_pct": 0.0,
-      "h3_coverage_count": 1,
-      "centroid_lat": 25.510162,
-      "centroid_lon": 57.097324,
       "canonical_asset_href": "",
       "thumbnail_url": ""
     }
