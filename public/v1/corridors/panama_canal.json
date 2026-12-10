@@ -7,7 +7,53 @@
     -79.4,
     9.4
   ],
-  "updated_at_utc": "2026-12-09T20:20:09.874604+00:00",
-  "recent_passes_count": 0,
-  "scenes": []
+  "updated_at_utc": "2026-12-10T22:14:17.935129+00:00",
+  "recent_passes_count": 3,
+  "scenes": [
+    {
+      "scene_id": "S2C_MSIL2A_20261209T154551_R111_T17PPK_20261209T183424",
+      "corridor_id": "panama_canal",
+      "sensor_type": "OPTICAL_SENTINEL2",
+      "observation_date": "2026-12-09",
+      "timestamp_utc": "2026-12-09T15:45:51.025000+00:00",
+      "platform": "sentinel-2c",
+      "mgrs_or_orbit": "N/A",
+      "cloud_cover_pct": 6.61,
+      "h3_coverage_count": 1,
+      "centroid_lat": 8.547384,
+      "centroid_lon": -79.591913,
+      "canonical_asset_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/17/P/PK/2026/12/09/S2C_MSIL2A_20261209T154551_N0513_R111_T17PPK_20261209T183424.SAFE/GRANULE/L2A_T17PPK_A011807_20261209T154546/IMG_DATA/R10m/T17PPK_20261209T154551_TCI_10m.tif",
+      "thumbnail_url": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/17/P/PK/2026/12/09/S2C_MSIL2A_20261209T154551_N0513_R111_T17PPK_20261209T183424.SAFE/GRANULE/L2A_T17PPK_A011807_20261209T154546/IMG_DATA/R10m/T17PPK_20261209T154551_TCI_10m.tif?st=2026-12-09T22%3A14%3A19Z&se=2026-12-10T22%3A59%3A19Z&sp=rl&sv=2025-07-05&sr=c&skoid=9c8ff44a-6a2c-4dfb-b298-1c9212f64d9a&sktid=72f988bf-86f1-41af-91ab-2d7cd011db47&skt=2026-12-10T03%3A03%3A31Z&ske=2026-12-17T03%3A03%3A31Z&sks=b&skv=2025-07-05&sig=S8%2BJduxUYUPY/mH03NH03nu1UfwXLoPLbttPlDq/erE%3D"
+    },
+    {
+      "scene_id": "S2C_MSIL2A_20261209T154551_R111_T17PNL_20261209T183424",
+      "corridor_id": "panama_canal",
+      "sensor_type": "OPTICAL_SENTINEL2",
+      "observation_date": "2026-12-09",
+      "timestamp_utc": "2026-12-09T15:45:51.025000+00:00",
+      "platform": "sentinel-2c",
+      "mgrs_or_orbit": "N/A",
+      "cloud_cover_pct": 19.66,
+      "h3_coverage_count": 1,
+      "centroid_lat": 9.356234,
+      "centroid_lon": -80.086777,
+      "canonical_asset_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/17/P/NL/2026/12/09/S2C_MSIL2A_20261209T154551_N0513_R111_T17PNL_20261209T183424.SAFE/GRANULE/L2A_T17PNL_A011807_20261209T154546/IMG_DATA/R10m/T17PNL_20261209T154551_TCI_10m.tif",
+      "thumbnail_url": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/17/P/NL/2026/12/09/S2C_MSIL2A_20261209T154551_N0513_R111_T17PNL_20261209T183424.SAFE/GRANULE/L2A_T17PNL_A011807_20261209T154546/IMG_DATA/R10m/T17PNL_20261209T154551_TCI_10m.tif?st=2026-12-09T22%3A14%3A19Z&se=2026-12-10T22%3A59%3A19Z&sp=rl&sv=2025-07-05&sr=c&skoid=9c8ff44a-6a2c-4dfb-b298-1c9212f64d9a&sktid=72f988bf-86f1-41af-91ab-2d7cd011db47&skt=2026-12-10T03%3A03%3A31Z&ske=2026-12-17T03%3A03%3A31Z&sks=b&skv=2025-07-05&sig=S8%2BJduxUYUPY/mH03NH03nu1UfwXLoPLbttPlDq/erE%3D"
+    },
+    {
+      "scene_id": "S2C_MSIL2A_20261209T154551_R111_T17PNK_20261209T183424",
+      "corridor_id": "panama_canal",
+      "sensor_type": "OPTICAL_SENTINEL2",
+      "observation_date": "2026-12-09",
+      "timestamp_utc": "2026-12-09T15:45:51.025000+00:00",
+      "platform": "sentinel-2c",
+      "mgrs_or_orbit": "N/A",
+      "cloud_cover_pct": 14.22,
+      "h3_coverage_count": 1,
+      "centroid_lat": 8.548976,
+      "centroid_lon": -80.187399,
+      "canonical_asset_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/17/P/NK/2026/12/09/S2C_MSIL2A_20261209T154551_N0513_R111_T17PNK_20261209T183424.SAFE/GRANULE/L2A_T17PNK_A011807_20261209T154546/IMG_DATA/R10m/T17PNK_20261209T154551_TCI_10m.tif",
+      "thumbnail_url": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/17/P/NK/2026/12/09/S2C_MSIL2A_20261209T154551_N0513_R111_T17PNK_20261209T183424.SAFE/GRANULE/L2A_T17PNK_A011807_20261209T154546/IMG_DATA/R10m/T17PNK_20261209T154551_TCI_10m.tif?st=2026-12-09T22%3A14%3A19Z&se=2026-12-10T22%3A59%3A19Z&sp=rl&sv=2025-07-05&sr=c&skoid=9c8ff44a-6a2c-4dfb-b298-1c9212f64d9a&sktid=72f988bf-86f1-41af-91ab-2d7cd011db47&skt=2026-12-10T03%3A03%3A31Z&ske=2026-12-17T03%3A03%3A31Z&sks=b&skv=2025-07-05&sig=S8%2BJduxUYUPY/mH03NH03nu1UfwXLoPLbttPlDq/erE%3D"
+    }
+  ]
 }
