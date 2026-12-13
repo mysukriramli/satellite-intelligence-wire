@@ -1,7 +1,7 @@
 {
   "wire": "satellite-intelligence-wire",
   "schema_version": "2.0.0",
-  "generated_at": "2026-12-12T21:52:40.996111+00:00",
+  "generated_at": "2026-12-13T21:09:11.225934+00:00",
   "source_cursor": "planetary-computer-sentinel2-sentinel1-fusion",
   "freshness_slo_seconds": 86400,
   "artifacts": [

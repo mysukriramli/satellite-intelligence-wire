@@ -1,15 +1,24 @@
 {
-  "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T21:52:40.996111+00:00",
-  "deltas_count": 4,
+  "date": "2026-12-13",
+  "updated_at_utc": "2026-12-13T21:09:11.225934+00:00",
+  "deltas_count": 5,
   "deltas": [
     {
-      "delta_id": "delta_S2B_MSIL2A_20261_S2B_MSIL2A_20261",
-      "corridor_id": "bab_el_mandeb",
-      "mgrs_or_orbit": "N/A",
-      "latest_scene_id": "S2B_MSIL2A_20261210T073219_R049_T37PHR_20261210T094308",
-      "previous_scene_id": "S2B_MSIL2A_20261210T073219_R049_T38PKA_20261210T094308",
-      "cloud_delta_pct": 1.42,
+      "delta_id": "delta_S1D_IW_GRDH_1SDV_S1D_IW_GRDH_1SDV",
+      "corridor_id": "strait_of_malacca",
+      "mgrs_or_orbit": "ORBIT_70_ascending",
+      "latest_scene_id": "S1D_IW_GRDH_1SDV_20261213T113343_20261213T113408_005886_00B5B3",
+      "previous_scene_id": "S1D_IW_GRDH_1SDV_20261213T113408_20261213T113433_005886_00B5B3",
+      "cloud_delta_pct": 0.0,
+      "change_intensity": "NONE"
+    },
+    {
+      "delta_id": "delta_S1D_IW_GRDH_1SDV_S1D_IW_GRDH_1SDV",
+      "corridor_id": "strait_of_malacca",
+      "mgrs_or_orbit": "ORBIT_70_ascending",
+      "latest_scene_id": "S1D_IW_GRDH_1SDV_20261213T113318_20261213T113343_005886_00B5B3",
+      "previous_scene_id": "S1D_IW_GRDH_1SDV_20261213T113408_20261213T113433_005886_00B5B3",
+      "cloud_delta_pct": 0.0,
       "change_intensity": "NONE"
     },
     {
