@@ -7,23 +7,7 @@
     -79.4,
     9.4
   ],
-  "updated_at_utc": "2026-12-13T21:09:11.225934+00:00",
-  "recent_passes_count": 1,
-  "scenes": [
-    {
-      "scene_id": "S2C_MSIL2A_20261212T155521_R011_T17PPL_20261212T184210",
-      "corridor_id": "panama_canal",
-      "sensor_type": "OPTICAL_SENTINEL2",
-      "observation_date": "2026-12-12",
-      "timestamp_utc": "2026-12-12T15:55:21.024000+00:00",
-      "platform": "sentinel-2c",
-      "mgrs_or_orbit": "N/A",
-      "cloud_cover_pct": 26.12,
-      "h3_coverage_count": 1,
-      "centroid_lat": 9.453416,
-      "centroid_lon": -79.912068,
-      "canonical_asset_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/17/P/PL/2026/12/12/S2C_MSIL2A_20261212T155521_N0513_R011_T17PPL_20261212T184210.SAFE/GRANULE/L2A_T17PPL_A011850_20261212T155522/IMG_DATA/R10m/T17PPL_20261212T155521_TCI_10m.tif",
-      "thumbnail_url": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/17/P/PL/2026/12/12/S2C_MSIL2A_20261212T155521_N0513_R011_T17PPL_20261212T184210.SAFE/GRANULE/L2A_T17PPL_A011850_20261212T155522/IMG_DATA/R10m/T17PPL_20261212T155521_TCI_10m.tif?st=2026-12-12T21%3A09%3A12Z&se=2026-12-13T21%3A54%3A12Z&sp=rl&sv=2025-07-05&sr=c&skoid=9c8ff44a-6a2c-4dfb-b298-1c9212f64d9a&sktid=72f988bf-86f1-41af-91ab-2d7cd011db47&skt=2026-12-12T02%3A23%3A04Z&ske=2026-12-19T02%3A23%3A04Z&sks=b&skv=2025-07-05&sig=8aey4jIwq3%2B046srZZmajFy1n4kSPUlz46hAiCrYIn8%3D"
-    }
-  ]
+  "updated_at_utc": "2026-12-15T01:06:45.490881+00:00",
+  "recent_passes_count": 0,
+  "scenes": []
 }
