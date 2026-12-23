@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-22",
-  "generated_at_utc": "2026-12-22T13:45:04.106863+00:00",
-  "new_scenes_ingested": 19,
-  "total_monitored_scenes": 19,
-  "deltas_detected": 12
+  "date": "2026-12-23",
+  "generated_at_utc": "2026-12-23T13:26:18.033497+00:00",
+  "new_scenes_ingested": 17,
+  "total_monitored_scenes": 17,
+  "deltas_detected": 11
 }
