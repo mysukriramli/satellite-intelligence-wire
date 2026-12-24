@@ -1,105 +1,87 @@
 {
-  "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T13:26:18.033497+00:00",
-  "deltas_count": 11,
+  "date": "2026-12-24",
+  "updated_at_utc": "2026-12-24T13:33:01.178183+00:00",
+  "deltas_count": 9,
   "deltas": [
     {
-      "delta_id": "delta_S1D_IW_GRDH_1SDV_S1D_IW_GRDH_1SDV",
-      "corridor_id": "strait_of_malacca",
-      "mgrs_or_orbit": "ORBIT_18_descending",
-      "latest_scene_id": "S1D_IW_GRDH_1SDV_20261221T224718_20261221T224743_006009_00B9F1",
-      "previous_scene_id": "S1D_IW_GRDH_1SDV_20261221T224743_20261221T224808_006009_00B9F1",
-      "cloud_delta_pct": 0.0,
-      "change_intensity": "NONE"
-    },
-    {
-      "delta_id": "delta_S1D_IW_GRDH_1SDV_S1D_IW_GRDH_1SDV",
-      "corridor_id": "strait_of_malacca",
-      "mgrs_or_orbit": "ORBIT_18_descending",
-      "latest_scene_id": "S1D_IW_GRDH_1SDV_20261221T224653_20261221T224718_006009_00B9F1",
-      "previous_scene_id": "S1D_IW_GRDH_1SDV_20261221T224743_20261221T224808_006009_00B9F1",
-      "cloud_delta_pct": 0.0,
-      "change_intensity": "NONE"
-    },
-    {
-      "delta_id": "delta_S1D_IW_GRDH_1SDV_S1D_IW_GRDH_1SDV",
-      "corridor_id": "strait_of_malacca",
-      "mgrs_or_orbit": "ORBIT_18_descending",
-      "latest_scene_id": "S1D_IW_GRDH_1SDV_20261221T224624_20261221T224653_006009_00B9F1",
-      "previous_scene_id": "S1D_IW_GRDH_1SDV_20261221T224743_20261221T224808_006009_00B9F1",
-      "cloud_delta_pct": 0.0,
-      "change_intensity": "NONE"
-    },
-    {
-      "delta_id": "delta_S1C_IW_GRDH_1SDV_S1D_IW_GRDH_1SDV",
+      "delta_id": "delta_S2C_MSIL2A_20261_S2C_MSIL2A_20261",
       "corridor_id": "bab_el_mandeb",
-      "mgrs_or_orbit": "ORBIT_116_ascending",
-      "latest_scene_id": "S1C_IW_GRDH_1SDV_20261222T151832_20261222T151857_010889_015CE1",
-      "previous_scene_id": "S1D_IW_GRDH_1SDV_20261122T151847_20261122T151906_005582_00AB15",
-      "cloud_delta_pct": 0.0,
-      "change_intensity": "NONE"
-    },
-    {
-      "delta_id": "delta_S1C_IW_GRDH_1SDV_S1C_IW_GRDH_1SDV",
-      "corridor_id": "bab_el_mandeb",
-      "mgrs_or_orbit": "ORBIT_116_ascending",
-      "latest_scene_id": "S1C_IW_GRDH_1SDV_20261222T151807_20261222T151832_010889_015CE1",
-      "previous_scene_id": "S1C_IW_GRDH_1SDV_20261222T151832_20261222T151857_010889_015CE1",
-      "cloud_delta_pct": 0.0,
-      "change_intensity": "NONE"
-    },
-    {
-      "delta_id": "delta_S1C_IW_GRDH_1SDV_S1C_IW_GRDH_1SDV",
-      "corridor_id": "bab_el_mandeb",
-      "mgrs_or_orbit": "ORBIT_116_ascending",
-      "latest_scene_id": "S1C_IW_GRDH_1SDV_20261222T151742_20261222T151807_010889_015CE1",
-      "previous_scene_id": "S1C_IW_GRDH_1SDV_20261222T151832_20261222T151857_010889_015CE1",
-      "cloud_delta_pct": 0.0,
-      "change_intensity": "NONE"
-    },
-    {
-      "delta_id": "delta_S1D_IW_GRDH_1SDV_S1C_IW_GRDH_1SDV",
-      "corridor_id": "bab_el_mandeb",
-      "mgrs_or_orbit": "ORBIT_6_descending",
-      "latest_scene_id": "S1D_IW_GRDH_1SDV_20261221T025947_20261221T030012_005997_00B987",
-      "previous_scene_id": "S1C_IW_GRDH_1SDV_20261121T025927_20261121T025952_010429_014D81",
-      "cloud_delta_pct": 0.0,
-      "change_intensity": "NONE"
-    },
-    {
-      "delta_id": "delta_S1D_IW_GRDH_1SDV_S1D_IW_GRDH_1SDV",
-      "corridor_id": "bab_el_mandeb",
-      "mgrs_or_orbit": "ORBIT_6_descending",
-      "latest_scene_id": "S1D_IW_GRDH_1SDV_20261221T025922_20261221T025947_005997_00B987",
-      "previous_scene_id": "S1D_IW_GRDH_1SDV_20261221T025947_20261221T030012_005997_00B987",
-      "cloud_delta_pct": 0.0,
-      "change_intensity": "NONE"
-    },
-    {
-      "delta_id": "delta_S1D_IW_GRDH_1SDV_S1D_IW_GRDH_1SDV",
-      "corridor_id": "bab_el_mandeb",
-      "mgrs_or_orbit": "ORBIT_6_descending",
-      "latest_scene_id": "S1D_IW_GRDH_1SDV_20261221T025857_20261221T025922_005997_00B987",
-      "previous_scene_id": "S1D_IW_GRDH_1SDV_20261221T025947_20261221T030012_005997_00B987",
-      "cloud_delta_pct": 0.0,
-      "change_intensity": "NONE"
-    },
-    {
-      "delta_id": "delta_S1C_IW_GRDH_1SDV_S1C_IW_GRDH_1SDV",
-      "corridor_id": "strait_of_hormuz",
-      "mgrs_or_orbit": "ORBIT_93_descending",
-      "latest_scene_id": "S1C_IW_GRDH_1SDV_20261221T020559_20261221T020629_010866_015C16",
-      "previous_scene_id": "S1C_IW_GRDH_1SDV_20261221T020629_20261221T020702_010866_015C16",
-      "cloud_delta_pct": 0.0,
-      "change_intensity": "NONE"
-    },
-    {
-      "delta_id": "delta_S2A_MSIL2A_20261_S2A_MSIL2A_20261",
-      "corridor_id": "panama_canal",
       "mgrs_or_orbit": "N/A",
-      "latest_scene_id": "S2A_MSIL2A_20261221T154551_R111_T17PNK_20261221T195607",
-      "previous_scene_id": "S2A_MSIL2A_20261221T154551_R111_T17PPK_20261221T195607",
-      "cloud_delta_pct": 8.06,
+      "latest_scene_id": "S2C_MSIL2A_20261222T072321_R006_T38PLU_20261222T105154",
+      "previous_scene_id": "S2C_MSIL2A_20261222T072321_R006_T38PLV_20261222T105154",
+      "cloud_delta_pct": 5.16,
+      "change_intensity": "NONE"
+    },
+    {
+      "delta_id": "delta_S2C_MSIL2A_20261_S2C_MSIL2A_20261",
+      "corridor_id": "strait_of_hormuz",
+      "mgrs_or_orbit": "N/A",
+      "latest_scene_id": "S2C_MSIL2A_20261223T065311_R020_T40REQ_20261223T101010",
+      "previous_scene_id": "S2C_MSIL2A_20261223T065311_R020_T40RER_20261223T101010",
+      "cloud_delta_pct": 0.5,
+      "change_intensity": "NONE"
+    },
+    {
+      "delta_id": "delta_S2C_MSIL2A_20261_S2C_MSIL2A_20261",
+      "corridor_id": "strait_of_hormuz",
+      "mgrs_or_orbit": "N/A",
+      "latest_scene_id": "S2C_MSIL2A_20261223T065311_R020_T40REP_20261223T101010",
+      "previous_scene_id": "S2C_MSIL2A_20261223T065311_R020_T40RER_20261223T101010",
+      "cloud_delta_pct": 0.99,
+      "change_intensity": "NONE"
+    },
+    {
+      "delta_id": "delta_S2C_MSIL2A_20261_S2C_MSIL2A_20261",
+      "corridor_id": "strait_of_hormuz",
+      "mgrs_or_orbit": "N/A",
+      "latest_scene_id": "S2C_MSIL2A_20261223T065311_R020_T40RDR_20261223T101010",
+      "previous_scene_id": "S2C_MSIL2A_20261223T065311_R020_T40RER_20261223T101010",
+      "cloud_delta_pct": 0.17,
+      "change_intensity": "NONE"
+    },
+    {
+      "delta_id": "delta_S2C_MSIL2A_20261_S2C_MSIL2A_20261",
+      "corridor_id": "strait_of_hormuz",
+      "mgrs_or_orbit": "N/A",
+      "latest_scene_id": "S2C_MSIL2A_20261223T065311_R020_T40RDQ_20261223T101010",
+      "previous_scene_id": "S2C_MSIL2A_20261223T065311_R020_T40RER_20261223T101010",
+      "cloud_delta_pct": 0.1,
+      "change_intensity": "NONE"
+    },
+    {
+      "delta_id": "delta_S2C_MSIL2A_20261_S2C_MSIL2A_20261",
+      "corridor_id": "strait_of_hormuz",
+      "mgrs_or_orbit": "N/A",
+      "latest_scene_id": "S2C_MSIL2A_20261223T065311_R020_T40RDP_20261223T101010",
+      "previous_scene_id": "S2C_MSIL2A_20261223T065311_R020_T40RER_20261223T101010",
+      "cloud_delta_pct": 0.06,
+      "change_intensity": "NONE"
+    },
+    {
+      "delta_id": "delta_S2C_MSIL2A_20261_S2C_MSIL2A_20261",
+      "corridor_id": "strait_of_hormuz",
+      "mgrs_or_orbit": "N/A",
+      "latest_scene_id": "S2C_MSIL2A_20261223T065311_R020_T40RCR_20261223T101010",
+      "previous_scene_id": "S2C_MSIL2A_20261223T065311_R020_T40RER_20261223T101010",
+      "cloud_delta_pct": 0.05,
+      "change_intensity": "NONE"
+    },
+    {
+      "delta_id": "delta_S2C_MSIL2A_20261_S2C_MSIL2A_20261",
+      "corridor_id": "strait_of_hormuz",
+      "mgrs_or_orbit": "N/A",
+      "latest_scene_id": "S2C_MSIL2A_20261223T065311_R020_T40RCQ_20261223T101010",
+      "previous_scene_id": "S2C_MSIL2A_20261223T065311_R020_T40RER_20261223T101010",
+      "cloud_delta_pct": 0.01,
+      "change_intensity": "NONE"
+    },
+    {
+      "delta_id": "delta_S2C_MSIL2A_20261_S2C_MSIL2A_20261",
+      "corridor_id": "strait_of_hormuz",
+      "mgrs_or_orbit": "N/A",
+      "latest_scene_id": "S2C_MSIL2A_20261223T065311_R020_T40RCP_20261223T101010",
+      "previous_scene_id": "S2C_MSIL2A_20261223T065311_R020_T40RER_20261223T101010",
+      "cloud_delta_pct": 0.21,
       "change_intensity": "NONE"
     }
   ]
