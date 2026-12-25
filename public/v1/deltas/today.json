@@ -1,17 +1,8 @@
 {
-  "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T13:33:01.178183+00:00",
-  "deltas_count": 9,
+  "date": "2026-12-25",
+  "updated_at_utc": "2026-12-25T13:23:43.512442+00:00",
+  "deltas_count": 11,
   "deltas": [
-    {
-      "delta_id": "delta_S2C_MSIL2A_20261_S2C_MSIL2A_20261",
-      "corridor_id": "bab_el_mandeb",
-      "mgrs_or_orbit": "N/A",
-      "latest_scene_id": "S2C_MSIL2A_20261222T072321_R006_T38PLU_20261222T105154",
-      "previous_scene_id": "S2C_MSIL2A_20261222T072321_R006_T38PLV_20261222T105154",
-      "cloud_delta_pct": 5.16,
-      "change_intensity": "NONE"
-    },
     {
       "delta_id": "delta_S2C_MSIL2A_20261_S2C_MSIL2A_20261",
       "corridor_id": "strait_of_hormuz",
@@ -82,6 +73,33 @@
       "latest_scene_id": "S2C_MSIL2A_20261223T065311_R020_T40RCP_20261223T101010",
       "previous_scene_id": "S2C_MSIL2A_20261223T065311_R020_T40RER_20261223T101010",
       "cloud_delta_pct": 0.21,
+      "change_intensity": "NONE"
+    },
+    {
+      "delta_id": "delta_S2B_MSIL2A_20261_S2B_MSIL2A_20261",
+      "corridor_id": "panama_canal",
+      "mgrs_or_orbit": "N/A",
+      "latest_scene_id": "S2B_MSIL2A_20261224T154549_R111_T17PPK_20261224T191327",
+      "previous_scene_id": "S2B_MSIL2A_20261224T154549_R111_T17PPL_20261224T191327",
+      "cloud_delta_pct": 2.52,
+      "change_intensity": "NONE"
+    },
+    {
+      "delta_id": "delta_S2B_MSIL2A_20261_S2B_MSIL2A_20261",
+      "corridor_id": "panama_canal",
+      "mgrs_or_orbit": "N/A",
+      "latest_scene_id": "S2B_MSIL2A_20261224T154549_R111_T17PNL_20261224T191327",
+      "previous_scene_id": "S2B_MSIL2A_20261224T154549_R111_T17PPL_20261224T191327",
+      "cloud_delta_pct": 10.18,
+      "change_intensity": "NONE"
+    },
+    {
+      "delta_id": "delta_S2B_MSIL2A_20261_S2B_MSIL2A_20261",
+      "corridor_id": "panama_canal",
+      "mgrs_or_orbit": "N/A",
+      "latest_scene_id": "S2B_MSIL2A_20261224T154549_R111_T17PNK_20261224T191327",
+      "previous_scene_id": "S2B_MSIL2A_20261224T154549_R111_T17PPL_20261224T191327",
+      "cloud_delta_pct": 9.87,
       "change_intensity": "NONE"
     }
   ]

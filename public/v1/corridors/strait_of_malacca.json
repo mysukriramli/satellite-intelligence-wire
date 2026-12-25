@@ -7,7 +7,23 @@
     104.5,
     6.0
   ],
-  "updated_at_utc": "2026-12-24T13:33:01.178183+00:00",
-  "recent_passes_count": 0,
-  "scenes": []
+  "updated_at_utc": "2026-12-25T13:23:43.512442+00:00",
+  "recent_passes_count": 1,
+  "scenes": [
+    {
+      "scene_id": "S1C_IW_GRDH_1SDV_20261224T114106_20261224T114135_010915_015DDD",
+      "corridor_id": "strait_of_malacca",
+      "sensor_type": "RADAR_SAR_SENTINEL1",
+      "observation_date": "2026-12-24",
+      "timestamp_utc": "2026-12-24T11:41:20.804911+00:00",
+      "platform": "sentinel-1c",
+      "mgrs_or_orbit": "ORBIT_142_ascending",
+      "cloud_cover_pct": 0.0,
+      "h3_coverage_count": 1,
+      "centroid_lat": 1.751723,
+      "centroid_lon": 98.946995,
+      "canonical_asset_href": "",
+      "thumbnail_url": ""
+    }
+  ]
 }
