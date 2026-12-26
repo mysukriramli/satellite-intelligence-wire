@@ -7,7 +7,23 @@
     44.0,
     14.0
   ],
-  "updated_at_utc": "2026-12-25T13:23:43.512442+00:00",
-  "recent_passes_count": 0,
-  "scenes": []
+  "updated_at_utc": "2026-12-26T12:42:45.904701+00:00",
+  "recent_passes_count": 1,
+  "scenes": [
+    {
+      "scene_id": "S2A_MSIL2A_20261224T072301_R006_T38PLU_20261224T123637",
+      "corridor_id": "bab_el_mandeb",
+      "sensor_type": "OPTICAL_SENTINEL2",
+      "observation_date": "2026-12-24",
+      "timestamp_utc": "2026-12-24T07:23:01.024000+00:00",
+      "platform": "sentinel-2a",
+      "mgrs_or_orbit": "N/A",
+      "cloud_cover_pct": 13.76,
+      "h3_coverage_count": 1,
+      "centroid_lat": 12.165923,
+      "centroid_lon": 43.976776,
+      "canonical_asset_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/38/P/LU/2026/12/24/S2A_MSIL2A_20261224T072301_N0513_R006_T38PLU_20261224T123637.SAFE/GRANULE/L2A_T38PLU_A060092_20261224T073534/IMG_DATA/R10m/T38PLU_20261224T072301_TCI_10m.tif",
+      "thumbnail_url": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/38/P/LU/2026/12/24/S2A_MSIL2A_20261224T072301_N0513_R006_T38PLU_20261224T123637.SAFE/GRANULE/L2A_T38PLU_A060092_20261224T073534/IMG_DATA/R10m/T38PLU_20261224T072301_TCI_10m.tif?st=2026-12-25T12%3A42%3A48Z&se=2026-12-26T20%3A42%3A48Z&sp=rl&sv=2025-01-05&sr=c&skoid=78b487b1-7b73-4cfe-85f8-c55ed242460d&sktid=72f988bf-86f1-41af-91ab-2d7cd011db47&skt=2026-12-26T12%3A42%3A32Z&ske=2027-01-02T12%3A41%3A32Z&sks=b&skv=2025-01-05&sig=aPUvDMRlR4fGOLszARSNSFdMYMLMjD49cE86Acb989w%3D"
+    }
+  ]
 }
