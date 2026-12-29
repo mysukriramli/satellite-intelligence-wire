@@ -7,8 +7,8 @@
     104.5,
     6.0
   ],
-  "updated_at_utc": "2026-12-28T15:58:25.123190+00:00",
-  "recent_passes_count": 9,
+  "updated_at_utc": "2026-12-29T14:47:15.694766+00:00",
+  "recent_passes_count": 5,
   "scenes": [
     {
       "scene_id": "S1D_IW_GRDH_1SDV_20261227T111757_20261227T111822_006090_00BCC0",
@@ -82,66 +82,6 @@
       "h3_coverage_count": 1,
       "centroid_lat": 0.408778,
       "centroid_lon": 105.411602,
-      "canonical_asset_href": "",
-      "thumbnail_url": ""
-    },
-    {
-      "scene_id": "S1D_IW_GRDH_1SDV_20261226T225541_20261226T225606_006082_00BC7D",
-      "corridor_id": "strait_of_malacca",
-      "sensor_type": "RADAR_SAR_SENTINEL1",
-      "observation_date": "2026-12-26",
-      "timestamp_utc": "2026-12-26T22:55:53.932731+00:00",
-      "platform": "sentinel-1d",
-      "mgrs_or_orbit": "ORBIT_91_descending",
-      "cloud_cover_pct": 0.0,
-      "h3_coverage_count": 1,
-      "centroid_lat": 1.282263,
-      "centroid_lon": 101.831108,
-      "canonical_asset_href": "",
-      "thumbnail_url": ""
-    },
-    {
-      "scene_id": "S1D_IW_GRDH_1SDV_20261226T225516_20261226T225541_006082_00BC7D",
-      "corridor_id": "strait_of_malacca",
-      "sensor_type": "RADAR_SAR_SENTINEL1",
-      "observation_date": "2026-12-26",
-      "timestamp_utc": "2026-12-26T22:55:28.932462+00:00",
-      "platform": "sentinel-1d",
-      "mgrs_or_orbit": "ORBIT_91_descending",
-      "cloud_cover_pct": 0.0,
-      "h3_coverage_count": 1,
-      "centroid_lat": 2.792507,
-      "centroid_lon": 102.144668,
-      "canonical_asset_href": "",
-      "thumbnail_url": ""
-    },
-    {
-      "scene_id": "S1D_IW_GRDH_1SDV_20261226T225451_20261226T225516_006082_00BC7D",
-      "corridor_id": "strait_of_malacca",
-      "sensor_type": "RADAR_SAR_SENTINEL1",
-      "observation_date": "2026-12-26",
-      "timestamp_utc": "2026-12-26T22:55:03.932193+00:00",
-      "platform": "sentinel-1d",
-      "mgrs_or_orbit": "ORBIT_91_descending",
-      "cloud_cover_pct": 0.0,
-      "h3_coverage_count": 1,
-      "centroid_lat": 4.302945,
-      "centroid_lon": 102.455852,
-      "canonical_asset_href": "",
-      "thumbnail_url": ""
-    },
-    {
-      "scene_id": "S1D_IW_GRDH_1SDV_20261226T225422_20261226T225451_006082_00BC7D",
-      "corridor_id": "strait_of_malacca",
-      "sensor_type": "RADAR_SAR_SENTINEL1",
-      "observation_date": "2026-12-26",
-      "timestamp_utc": "2026-12-26T22:54:36.783138+00:00",
-      "platform": "sentinel-1d",
-      "mgrs_or_orbit": "ORBIT_91_descending",
-      "cloud_cover_pct": 0.0,
-      "h3_coverage_count": 1,
-      "centroid_lat": 5.942802,
-      "centroid_lon": 102.793438,
       "canonical_asset_href": "",
       "thumbnail_url": ""
     }
